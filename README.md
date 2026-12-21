@@ -1,4 +1,4 @@
-# flutter_application_2
+# Smart Farm
 This flutter project is to monitor a smart irrigation system.
 - To measure Soil moisture using Soil Moisture Sensor
 - To measure Temperature and Humidity Sensor using DHT11 or DHT22, the codes for each dht is the same the 
