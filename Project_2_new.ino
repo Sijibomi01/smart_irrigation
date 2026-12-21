@@ -13,15 +13,8 @@
 #define LED_PIN_CONTROL4 27
 #define SOIL_MOISTURE_PIN 34
 
-// Define WiFi credentials
-#define WIFI_SSID \"REDACTED\"
-#define WIFI_PASSWORD \"REDACTED\"
-
-// Define Firebase API Key, Project ID, and user credentials
-#define API_KEY "AIzaSyD24mv_Mz01Qa9s6RmRafN8U8NV5xd_OpE"
-#define FIREBASE_PROJECT_ID "esp32-1b942"
-#define USER_EMAIL \"REDACTED\"
-#define USER_PASSWORD \"REDACTED\"
+// Wi-Fi and Firebase credentials. Copy secrets.example.h to secrets.h and fill it in.
+#include "secrets.h"
 
 // Define Firebase Data object, Firebase authentication, and configuration
 FirebaseData fbdo;
