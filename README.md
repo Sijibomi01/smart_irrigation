@@ -9,6 +9,7 @@ is low with the press of a toggle button
 - The flutter ui can be gotten from any UI on the internet
 - The sdk environment used was 3.22, note that the java version must correspond to the build.gradle  file runtime
 - the arduino file is in project_2_new.ino
+- copy `secrets.example.h` to `secrets.h` and add your own Wi-Fi and Firebase details before uploading; `secrets.h` is never committed
 A new Flutter project.
 For android Display
 <img width="138" alt="Picture2" src="https://github.com/user-attachments/assets/5db57922-5c0a-431e-b737-62ce14873dfb" />
