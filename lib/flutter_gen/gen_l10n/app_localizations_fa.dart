@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for Persian (`fa`).
 class AppLocalizationsFa extends AppLocalizations {
-  AppLocalizationsFa([super.locale = 'fa']);
+  AppLocalizationsFa([String locale = 'fa']) : super(locale);
 
   @override
   String get smartIrrigation => 'آبیاری هوشمند';
@@ -56,5 +60,6 @@ class AppLocalizationsFa extends AppLocalizations {
   String get irrigationoff => 'آبیاری خاموش';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'Multilingual Smart Irrigation Application';
+  String get multilingualsmartIrrigationapplication =>
+      'Multilingual Smart Irrigation Application';
 }

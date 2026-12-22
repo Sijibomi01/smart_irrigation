@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for Hindi (`hi`).
 class AppLocalizationsHi extends AppLocalizations {
-  AppLocalizationsHi([super.locale = 'hi']);
+  AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
   String get smartIrrigation => 'स्मार्ट सिंचाई';
@@ -56,5 +60,6 @@ class AppLocalizationsHi extends AppLocalizations {
   String get irrigationoff => 'सिंचाई बंद';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'Multilingual Smart Irrigation Application';
+  String get multilingualsmartIrrigationapplication =>
+      'Multilingual Smart Irrigation Application';
 }
