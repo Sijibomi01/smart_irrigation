@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for English (`en`).
 class AppLocalizationsEn extends AppLocalizations {
-  AppLocalizationsEn([super.locale = 'en']);
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
   String get smartIrrigation => 'Smart irrigation';
@@ -56,5 +60,6 @@ class AppLocalizationsEn extends AppLocalizations {
   String get irrigationoff => 'IRRIGATION OFF';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'Multilingual Smart Irrigation Application';
+  String get multilingualsmartIrrigationapplication =>
+      'Multilingual Smart Irrigation Application';
 }

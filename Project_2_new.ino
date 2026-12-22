@@ -75,10 +75,13 @@ void loop() {
   FirebaseJson content;
 
   // Read temperature and humidity from the DHT sensor
-  float temperature = 20;
-  float humidity = 50;
-  int soilMoistureValue = 89;
-  float soilMoisture = 28;
+  float temperature = dht.readTemperature();
+  float humidity = dht.readHumidity();
+
+  // The probe reads high when dry: 4095 is 0% and 0 is 100%. Calibrate both
+  // ends for your own probe.
+  int soilMoistureValue = analogRead(SOIL_MOISTURE_PIN);
+  float soilMoisture = map(soilMoistureValue, 4095, 0, 0, 100);
 
   // Print temperature, humidity, and soil moisture values
   Serial.println(temperature);

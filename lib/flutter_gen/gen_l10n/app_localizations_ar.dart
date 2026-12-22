@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for Arabic (`ar`).
 class AppLocalizationsAr extends AppLocalizations {
-  AppLocalizationsAr([super.locale = 'ar']);
+  AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
   String get smartIrrigation => 'الرياحه الذكية';
@@ -56,5 +60,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get irrigationoff => 'إيقاف الري';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'تطبيق الري الذكي متعدد اللغات';
+  String get multilingualsmartIrrigationapplication =>
+      'تطبيق الري الذكي متعدد اللغات';
 }

@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for Bulgarian (`bg`).
 class AppLocalizationsBg extends AppLocalizations {
-  AppLocalizationsBg([super.locale = 'bg']);
+  AppLocalizationsBg([String locale = 'bg']) : super(locale);
 
   @override
   String get smartIrrigation => 'ìfòye-bomirin ilẹ';
@@ -26,7 +30,7 @@ class AppLocalizationsBg extends AppLocalizations {
   String get soilMoisture => 'ìrinmi inú ilẹ̀';
 
   @override
-  String get donthaveanaccount => 'O kò ní akanti ? ';
+  String get donthaveanaccount => 'O kò ní akanti';
 
   @override
   String get welcomebackuser => 'Kaabọ padà Oníse';
@@ -41,7 +45,7 @@ class AppLocalizationsBg extends AppLocalizations {
   String get settings => 'ìṣètò ní ẹsẹẹsẹ';
 
   @override
-  String get register => 'Sàjèwò';
+  String get register => 'Iforukọsilé';
 
   @override
   String get changeLanguage => 'Ìyípadà Èdè';
@@ -53,8 +57,9 @@ class AppLocalizationsBg extends AppLocalizations {
   String get irrigationstarted => 'ìbomirin ilẹ bẹ̀rẹ̀';
 
   @override
-  String get irrigationoff => 'MABOMI';
+  String get irrigationoff => 'Mábomí rárá';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'irinsẹ ìfòye-bomirin ilẹ alágbèékà alèdè-púpọ̀';
+  String get multilingualsmartIrrigationapplication =>
+      'irinsẹ ìfòye-bomirin ilẹ alágbèékà elédè-púpọ̀';
 }

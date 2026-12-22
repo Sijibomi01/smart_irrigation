@@ -130,6 +130,7 @@ class _SignInPageState extends State<SignInPage> {
                       textColor: Colors.black87, onPressed: () {
                         FirebaseAuth.instance.signInWithEmailAndPassword(email: _email.text,
                         password: _password.text).then((value) {
+                          if (!context.mounted) return;
                           Navigator.push(context, MaterialPageRoute(builder: ((context) => const HomeScreen())));
 
                         });
