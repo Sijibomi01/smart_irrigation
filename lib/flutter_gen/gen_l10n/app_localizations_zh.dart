@@ -1,8 +1,12 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
 
 /// The translations for Chinese (`zh`).
 class AppLocalizationsZh extends AppLocalizations {
-  AppLocalizationsZh([super.locale = 'zh']);
+  AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
   String get smartIrrigation => 'Kaifin ban ruwa';
@@ -56,5 +60,6 @@ class AppLocalizationsZh extends AppLocalizations {
   String get irrigationoff => 'Ban ruwa yana tsayawa';
 
   @override
-  String get multilingualsmartIrrigationapplication => 'Man hajar wayar salula mai kaifin basira ta ban ruwa ta harsuna da dama';
+  String get multilingualsmartIrrigationapplication =>
+      'Man hajar wayar salula mai kaifin basira ta ban ruwa ta harsuna da dama';
 }

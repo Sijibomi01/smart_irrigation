@@ -123,6 +123,7 @@ class _RegisterPageState extends State<RegisterPage> {
                           if (kDebugMode) {
                             print("Created New Account");
                           }
+                          if (!context.mounted) return;
                           Navigator.push(context, MaterialPageRoute(builder: ((context) => const HomeScreen())));
                         },
                         ).onError((error, stackTrace){

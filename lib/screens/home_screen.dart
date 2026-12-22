@@ -8,7 +8,7 @@ import 'package:flutter_application_2/classes/language_constants.dart';
 import 'package:flutter_application_2/dart_files/constants.dart';
 import 'package:flutter_application_2/main.dart';
 import 'package:flutter_application_2/sensor.dart';
-import 'package:flutter_application_2/widgets/my_sensor_card.dart';
+import 'package:flutter_application_2/widgets/sensor_readings.dart';
 
 
 
@@ -115,40 +115,11 @@ class _HomeScreenState extends State<HomeScreen> {
               child: Column(
                  crossAxisAlignment: CrossAxisAlignment.center,
                             children: [
-                                MySensorCard(
-                                value: data.docs.first.data().humidity,
-                                unit: '%',
-                                name: translation(context).humidity,
-                                assetImage: const AssetImage(
-                                  
-                                  'assets/images/humidity_icon.png',
-                                ),
-                                trendData: rhList!,
-                                linePoint: Colors.blue,
-                              ),
-                              const SizedBox(
-                                height: 20,
-                              ),
-                              MySensorCard(
-                                value: data.docs.first.data().temperature,
-                                unit: '\'C',
-                                name: translation(context).temperature,
-                                assetImage: const AssetImage(
-                                  'assets/images/temperature_icon.png',
-                                ),
-                                trendData: tempList!,
-                                linePoint: Colors.redAccent,
-                              ),
-                              const SizedBox(height: 20),
-                              MySensorCard(
-                                value: data.docs.first.data().temperature,
-                                unit: '%',
-                                name: translation(context).soilMoisture,
-                                assetImage: const AssetImage(
-                                  'assets/images/SoilMoistures.png',
-                                ),
-                                trendData: soilList!,
-                                linePoint: Colors.green,
+                              SensorReadings(
+                                reading: data.docs.first.data(),
+                                humidityTrend: rhList!,
+                                temperatureTrend: tempList!,
+                                soilMoistureTrend: soilList!,
                               ),
                               const SizedBox(height: 20),
                               SwitchListTile(value: ledState1, 

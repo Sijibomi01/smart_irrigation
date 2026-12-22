@@ -1,5 +1,5 @@
 name: flutter_application_2
-description: "A new Flutter project."
+description: "Monitor and control a small irrigation system."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -35,7 +35,7 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.6
-  google_fonts: ^6.2.0
+  google_fonts: ^6.3.0
   flutter_svg: ^2.0.10+1
   firebase_core: ^2.30.1
   cloud_firestore: ^4.17.2
@@ -44,12 +44,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   intl: any
-  simple_shared_preferences: ^1.2.3
   shared_preferences: ^2.2.3
-  get: ^4.6.6
-  flutter_gen: ^5.5.0+1
-  google_translate: ^0.0.6
-  l10n_mapper_generator: ^2.1.0
 
 dev_dependencies:
   flutter_test:
